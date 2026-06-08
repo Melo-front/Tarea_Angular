@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet"/>
+    <title>Tarea Angular</title>
+</head>
+<body>
+    <header class="bg-primary text-white text-center fs-1 p-2">Angular</header>
+
+
+<section class="TypeScript">
+        <div class="d-flex justify-content-center align-items-center bg-dark text-white">
+            <h2>TypeScript</h2>
+            </div>
+
+        <div class="d-flex flex-column flex-md-row">
+                <div>
+                    <h2 class="">¿Qué es TypeScript?</h1>
+                    <p>
+                        TypeScript es un lenguaje de programación desarrollado por Microsoft que extiende JavaScript agregando características como:
+                        <ul>
+                            <li>Tipado estático.</li>
+                            <li>Interfaces.</li>
+                            <li>Clases y programación orientada a objetos.</li>
+                            <li>Decoradores.</li>
+                            <li>Mejor autocompletado y detección temprana de errores.</li>
+                        </ul>
+                        TypeScript se compila a JavaScript para que pueda ejecutarse en cualquier navegador o entorno compatible con JavaScript.
+                    </p>
+
+                        <h2>Ventajas de TypeScript</h2>
+                        <ul>
+                            <li>Detecta errores durante el desarrollo.</li>
+                            <li>Facilita el mantenimiento de proyectos grandes.</li>
+                            <li>Mejora la legibilidad del código.</li>
+                            <li>Proporciona herramientas de desarrollo más potentes.</li>
+                        </ul>
+
+                        <h2>Tipado de Variables en TypeScript</h2>
+
+                        <p>Una variable puede declararse indicando explícitamente su tipo:</p>
+                        <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let nombre: string = "Juan";
+let edad: number = 30;
+let activo: boolean = true;
+                </code></pre></div>
+
+                <p>También puede inferirse automáticamente:</p>
+
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let ciudad = "Bogotá"; 
+                </code></pre></div>
+
+                <h2>Tipos de Datos en TypeScript</h2>
+
+                <p>Tipos primitivos</p>
+
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let nombre: string = "Juan";
+let edad: number = 30;
+let activo: boolean = true;
+                </code></pre></div>
+
+                <p>String</p>
+
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let mensaje: string = "Hola Mundo";
+                </code></pre></div>
+
+                <p>Number</p>
+
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let precio: number = 150.75;
+                </code></pre></div>
+
+                <p>Boolean</p>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let disponible: boolean = false;
+                </code></pre></div>
+
+                <p>Null y Undefined</p>
+<               <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let valor: null = null;
+let dato: undefined = undefined;
+                </code></pre></div>
+
+                <p>Arrays</p>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let numeros: number[] = [1, 2, 3];
+let nombres: Array<string> = ["Juan", "Ana"];
+                </code></pre></div>
+
+                <p>Tuplas</p>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+let persona: [string, number];
+persona = ["Juan", 30];
+                </code></pre></div>
+
+                <p>Enum</p>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+enum Estado {
+  Activo,
+  Inactivo,
+  Suspendido
+}
+
+let estado: Estado = Estado.Activo;
+                </code></pre></div>
+
+                
+
+                </div>
+        <div class="col-12 col-md-6 mitad_derecha">
+            <h2>Any</h2>
+        <p>
+                Permite cualquier tipo de dato. <hr>
+                No se recomienda abusar de este tipo.</p>
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-js">
+let variable: any = "Hola";
+variable = 10;
+                </code></pre></div>
+
+                <p>Unknown</p>
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-js">
+let dato: unknown;
+
+dato = "Hola";
+dato = 100;
+                </code></pre></div>
+                <p>Union Types <hr>
+                Permiten varios tipos.</p>
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-js">
+let codigo: string | number;
+
+codigo = "ABC";
+codigo = 123;
+                </code></pre></div>
+
+                <h2>Cómo tipar funciones</h2>
+
+                <h3>Función básica</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+function sumar(a: number, b: number): number {
+    return a + b;
+}
+                </code></pre></div>
+
+                <h3>Función flecha</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+const multiplicar = (a: number, b: number): number => {
+    return a * b;
+};
+                </code></pre></div>
+
+                <h3>Parámetros opcionales</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+function saludar(nombre: string, apellido?: string) {
+    return `Hola ${nombre}`;
+}
+                </code></pre></div>
+
+                <h3>Valor por defecto</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+function saludar(nombre: string = "Usuario") {
+    return `Hola ${nombre}`;
+}
+                </code></pre></div>
+                
+                <h2>Interfaces</h2>
+                <h3>Permiten definir la estructura de un objeto.</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+interface Usuario {
+    nombre: string;
+    edad: number;
+    activo: boolean;
+}
+
+
+Uso:
+
+const usuario: Usuario = {
+    nombre: "Juan",
+    edad: 30,
+    activo: true
+};
+                </code></pre></div>
+
+            <h2>Buenas prácticas en TypeScript</h2>
+
+            <ol>
+                <li>Evitar usar any</li>
+                <li>Utilizar interfaces</li>
+                <li>Mantener funciones pequeñas</li>
+                <li>Usar nombres descriptivos</li>
+                <li>Habilitar modo estricto</li>
+
+            </ol>
+
+
+        </div>
+
+
+
+    </section>
+
+<section class="Angular">
+        <div class="d-flex justify-content-center align-items-center bg-dark text-white p-2 m-2">
+            <h2>Angular</h2>
+            </div>
+
+        <div class="d-flex flex-column flex-md-row">
+                <div>
+                    <h2 class="">¿Qué es Angular CLI?</h1>
+                    <p>
+                        Angular CLI (Command Line Interface) es una herramienta oficial de Angular que permite crear, desarrollar, compilar y mantener aplicaciones Angular desde la línea de comandos.
+                    
+                    Sus principales ventajas son:
+                        <ul>
+                            <li>Generar proyectos automáticamente.</li>
+                            <li>Crear componentes y servicios.</li>
+                            <li>Ejecutar pruebas.</li>
+                            <li>Construir aplicaciones para producción.</li>
+                            <li>Automatizar tareas repetitivas.</li>
+                        </ul>
+                    
+                    </p>
+
+                        <h2>Comandos principales de Angular CLI</h2>
+                        <h3>Crear proyecto</h3>
+                        <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-bash">
+ng new mi-proyecto
+                </code></pre></div>
+
+                <h3>Ejecutar aplicación</h3>
+
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-bash">
+ng serve
+
+con puerto especifico
+
+ng serve --port 4201
+                </code></pre></div>
+
+                <h3>Crear componente</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-bash">
+ng generate component usuarios
+
+o  
+
+ng g c usuarios
+                </code></pre></div>
+
+                <h3>Crear servicio</h3>
+
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-bash">
+ng generate service services/usuario
+
+o 
+
+ng g s services/usuario
+                </code></pre></div>
+
+                <h3>Crear módulo</h3>
+
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-bash">
+ng generate module admin
+                </code></pre></div>
+
+
+
+                </div>
+        <div class="col-12 col-md-6 mitad_derecha">
+
+                <h3>Compilar proyecto</h3>
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-bash">
+ng build
+                </code></pre></div>
+
+                <h3>Compilar para producción</h3>
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-bash">
+ng build --configuration production
+                </code></pre></div>
+
+                <h3>Ejecutar pruebas unitarias</h3>
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-bash">
+ng test
+                </code></pre></div>
+
+                <h3>Ejecutar pruebas E2E</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-js">
+ng e2e
+                </code></pre></div>
+
+                <h3>Ver versión de Angular</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-bash">
+ng version
+                </code></pre></div>
+
+                <h3>Actualizar Angular</h3>
+                <div class="container consola-js">
+                                            <pre class="m-0 p-0"><code class="language-bash">
+ng update
+                </code></pre></div>
+
+            <h2>¿Qué son los Standalone Components?</h2>
+        <p>Desde Angular 14 se introdujeron los Standalone Components, que permiten crear componentes sin necesidad de declararlos dentro de un módulo (NgModule).</p>
+                
+
+                <p>Ejemplo</p>
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-js">
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-home',
+  standalone: true,
+  templateUrl: './home.component.html'
+})
+export class HomeComponent {}
+                </code></pre></div>
+
+                <h3>Ventajas</h3>
+                <ul>
+                    <li>Menos código.</li>
+                    <li>Menor complejidad.</li>
+                    <li>Mejor organización.</li>
+                    <li>Lazy Loading más sencillo.</li>
+                    <li>Arquitectura moderna recomendada por Angular.</li>
+                </ul>
+                <h3>Importación de dependencias</h3>
+                <div class="container consola-js">
+                        <pre class="m-0 p-0"><code class="language-js">
+@Component({
+  standalone: true,
+  imports: [CommonModule],
+  templateUrl: './home.component.html'
+})
+                </code></pre></div>
+
+              
+
+        </div>
+        </div>
+
+
+    </section>
+
+<section class="Proyecto_Angular">
+        <div class="d-flex justify-content-center align-items-center bg-dark text-white">
+            <h2>Estructura de un Proyecto Angular</h2>
+        </div>
+        <div class="d-flex flex-column flex-md-row">
+            <div class="col-12 col-md-6 overflow-auto">
+                <p>Angular genera automáticamente una estructura de carpetas y archivos que facilita la organización y el mantenimiento de la aplicación. </p>
+
+            <h2>Estructura General</h2>
+                <pre>
+mi-proyecto/
+│
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   ├── services/
+│   │   ├── models/
+│   │   ├── pages/
+│   │   ├── app.component.ts
+│   │   └── app.routes.ts
+│   │
+│   ├── assets/
+│   ├── environments/
+│   ├── index.html
+│   ├── main.ts
+│   └── styles.css
+│
+├── node_modules/
+├── angular.json
+├── package.json
+├── tsconfig.json
+└── README.md
+            </pre>
+            </div>
+                
+        <div class="col-12 col-md-6">
+        <h2>Archivos importantes</h2>
+        
+           <table border="1">
+                <thead>
+                    <tr>
+                        <th>Archivo</th>
+                        <th>Función</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>main.ts</td>
+                        <td>Punto de entrada de la aplicación</td>
+                    </tr>
+                    <tr>
+                        <td>app.component.ts</td>
+                        <td>Componente principal</td>
+                    </tr>
+                    <tr>
+                        <td>app.routes.ts</td>
+                        <td>Configuración de rutas</td>
+                    </tr>
+                    <tr>
+                        <td>angular.json</td>
+                        <td>Configuración de Angular</td>
+                    </tr>
+                    <tr>
+                        <td>package.json</td>
+                        <td>Dependencias del proyecto</td>
+                    </tr>
+                    <tr>
+                        <td>tsconfig.json</td>
+                        <td>Configuración de TypeScript</td>
+                    </tr>
+                    <tr>
+                        <td>assets</td>
+                        <td>Imágenes, fuentes y archivos estáticos</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        <h2>Buenas prácticas de organización</h2>
+        <ol>
+            <li>Separar componentes reutilizables y páginas.</li>
+            <li>Mantener los servicios dentro de una carpeta services.</li>
+            <li>Crear interfaces y modelos para tipar los datos.</li>
+            <li>Utilizar rutas organizadas por módulos o funcionalidades.</li>
+            <li>Evitar componentes demasiado grandes.</li>
+            <li>Mantener una estructura consistente en todo el proyecto.</li>
+        </ol>
+
+
+        </div>
+        </div>
+
+
+
+    </section>
+
+
+    <footer class="pt-3">
+<ul class="bg-dark text-white py-2 ">
+    <li><a href="https://www.typescriptlang.org/docs/">Documentación Oficial de TypeScript</a></li>
+
+    <li><a href="https://www.typescriptlang.org/docs/handbook/intro.html">TypeScript Handbook</a></li>
+
+    <li><a href="https://angular.dev/overview">Documentación Oficial de Angular</a></li>
+
+    <li><a href="https://angular.dev/tools/cli">Angular CLI Documentation</a></li>
+
+    <li><a href="https://angular.dev/guide/components/importing">Standalone Components en Angular</a></li>
+
+    <li><a href="https://learn.microsoft.com/en-us/training/paths/build-javascript-applications-typescript/">Microsoft Learn - TypeScript</a></li>
+
+    <li><a href="https://angular.dev/reference/configs/file-structure">Estructura de Proyectos Angular</a></li>
+
+    <li><a href="https://angular.dev/tutorials/learn-angular">Tutorial Oficial de Angular</a></li>
+</ul>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-bash.min.js"></script>
+    
+</body>
+</html>
